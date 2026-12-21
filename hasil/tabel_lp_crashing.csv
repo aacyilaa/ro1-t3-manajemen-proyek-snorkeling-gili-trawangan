@@ -1,0 +1,9 @@
+target_durasi_jam,biaya_langsung_rb,biaya_tak_langsung_rb,total_biaya_rb,total_crash_jam,aktivitas_dipercepat,optimum_global
+22.25,2500.0,3115.0,5615.0,0.0,Tidak ada (Jadwal Normal),False
+21.5,2570.0,3010.0,5580.0,0.75,B: 0.25; G: 0.50 jam,False
+20.5,2675.0,2870.0,5545.0,1.75,B: 1.00; E: 0.25; G: 0.50 jam,False
+19.75,2765.0,2765.0,5530.0,2.5,B: 1.00; E: 1.00; G: 0.50 jam,True
+19.5,2802.5,2730.0,5532.5,2.75,A: 0.25; B: 1.00; E: 1.00; G: 0.50 jam,False
+18.5,2952.5,2590.0,5542.5,3.75,A: 1.25; B: 1.00; E: 1.00; G: 0.50 jam,False
+17.5,3125.0,2450.0,5575.0,4.75,A: 1.50; B: 1.00; E: 1.00; F: 0.75; G: 0.50 jam,False
+16.5,3335.0,2310.0,5645.0,5.75,A: 1.50; B: 1.00; D: 0.75; E: 1.00; F: 1.00; G: 0.50 jam,False

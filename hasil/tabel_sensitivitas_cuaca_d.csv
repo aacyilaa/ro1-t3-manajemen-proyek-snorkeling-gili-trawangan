@@ -1,0 +1,6 @@
+skenario,delta_persen,b_D_jam,te_D_jam,te_proyek_jam,sd_proyek_jam,peluang_22_25_persen,peluang_24_00_persen
+Cuaca Sangat Cerah (-20%),-20,7.2,4.37,21.95,1.433,58.29,92.38
+Cuaca Cerah (-10%),-10,8.1,4.52,22.1,1.512,53.95,89.56
+Baseline Operasional (0%),0,9.0,4.67,22.25,1.601,50.0,86.29
+Gelombang Sedang (+10%),10,9.9,4.82,22.4,1.699,46.48,82.69
+Gelombang Tinggi (+20%),20,10.8,4.97,22.55,1.803,43.39,78.93

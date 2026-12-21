@@ -1,0 +1,4 @@
+skenario,delta_persen,tarif_c_ind_rb_per_jam,durasi_optimal_jam,biaya_langsung_rb,biaya_tak_langsung_rb,total_biaya_minimum_rb,total_crash_jam,kombinasi_percepatan
+Turun -20%,-20,112.0,20.75,2645.0,2324.0,4969.0,1.5,B: 1.00; G: 0.50 jam
+Baseline (0%),0,140.0,19.75,2765.0,2765.0,5530.0,2.5,B: 1.00; E: 1.00; G: 0.50 jam
+Naik +20%,20,168.0,18.25,2990.0,3066.0,6056.0,4.0,A: 1.50; B: 1.00; E: 1.00; G: 0.50 jam
