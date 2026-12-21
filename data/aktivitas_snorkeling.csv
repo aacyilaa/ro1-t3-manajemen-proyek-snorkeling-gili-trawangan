@@ -1,0 +1,8 @@
+kode,nama_aktivitas,predecessor,a,m,b,max_crash,cost_slope,jenis_data
+A,"Survei kesesuaian spot peta zonasi Gili Matra & registrasi karcis","",4.0,6.0,9.5,1.5,150.0,"Asumsi (acuan BKKPN) / Buatan"
+B,"Pengecekan & penyiapan alat (masker, snorkel, fin, jaket)","A",2.0,3.0,4.0,1.0,100.0,"Asumsi operasional / Buatan"
+C,"Koordinasi & booking kapten kapal (berjalan bareng B)","A",0.2,0.5,1.5,0.0,80.0,"Asumsi operasional / Buatan"
+D,"Pengiriman logistik tambahan/pelampung Bangsal-Gili Trawangan","B",3.0,4.0,9.0,1.5,220.0,"Asumsi (cuaca laut) / Buatan"
+E,"Pemetaan rute spot snorkeling (Coral, Statue, Turtle) & boarding","C,D",2.0,3.0,5.0,1.0,120.0,"Asumsi operasional / Buatan"
+F,"Briefing SOP keselamatan kapten/pemandu & uji coba (trial trip)","E",2.0,3.0,5.0,1.0,180.0,"Asumsi operasional / Buatan"
+G,"Penetapan jadwal sesi trip & pembukaan operasional layanan","F",1.0,2.0,3.0,0.5,90.0,"Asumsi operasional / Buatan"

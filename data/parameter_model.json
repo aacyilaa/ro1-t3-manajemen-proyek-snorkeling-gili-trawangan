@@ -1,0 +1,91 @@
+{
+  "proyek": "Penataan Layanan Snorkeling Trip di Gili Trawangan",
+  "mata_kuliah": "Riset Operasi 1 - Proyek Final Poster",
+  "kelompok": "T3-02",
+  "topik": "[T3] Manajemen Proyek",
+  "anggota": [
+    {
+      "nama": "Alifia Cahyani",
+      "nim": "G1D02510001"
+    },
+    {
+      "nama": "Atsila Sulafa Farras",
+      "nim": "G1D02510002"
+    }
+  ],
+  "satuan_waktu": "jam",
+  "satuan_biaya": "ribu_rupiah",
+  "biaya_langsung_normal_awal": 2500.0,
+  "tarif_biaya_tak_langsung": 140.0,
+  "n_simulasi": 10000,
+  "seed": 42,
+  "target_waktu_mc": [
+    20.0,
+    21.0,
+    22.0,
+    22.25,
+    23.0,
+    24.0,
+    25.0
+  ],
+  "target_durasi_crashing": [
+    22.25,
+    21.5,
+    20.5,
+    19.75,
+    19.5,
+    18.5,
+    17.5,
+    16.5
+  ],
+  "skenario_cuaca_bD": [
+    {
+      "label": "Cuaca Sangat Cerah (-20%)",
+      "delta_persen": -20,
+      "b_D": 7.2
+    },
+    {
+      "label": "Cuaca Cerah (-10%)",
+      "delta_persen": -10,
+      "b_D": 8.1
+    },
+    {
+      "label": "Baseline Operasional (0%)",
+      "delta_persen": 0,
+      "b_D": 9.0
+    },
+    {
+      "label": "Gelombang Sedang (+10%)",
+      "delta_persen": 10,
+      "b_D": 9.9
+    },
+    {
+      "label": "Gelombang Tinggi (+20%)",
+      "delta_persen": 20,
+      "b_D": 10.8
+    }
+  ],
+  "skenario_biaya_tak_langsung": [
+    {
+      "label": "Turun -20%",
+      "delta_persen": -20,
+      "c_ind": 112.0
+    },
+    {
+      "label": "Baseline (0%)",
+      "delta_persen": 0,
+      "c_ind": 140.0
+    },
+    {
+      "label": "Naik +20%",
+      "delta_persen": 20,
+      "c_ind": 168.0
+    }
+  ],
+  "jam_layanan_bkkpn_wita": "08.00-17.30 WITA",
+  "sumber_acuan_nyata": "BKKPN Kupang (2024) - TWP Gili Matra",
+  "catatan_data": {
+    "waktu_pert": "Asumsi operasional (acuan BKKPN Kupang & cuaca laut Bangsal-Gili Trawangan)",
+    "biaya_crashing": "Data buatan (sintetis) pada main.py"
+  }
+}
